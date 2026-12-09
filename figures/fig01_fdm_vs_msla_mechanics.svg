@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="355" viewBox="0 0 720 355" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-size: 14.5px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 11px; fill: #475569; }
+      .sub { font-size: 11.5px; font-weight: 700; fill: #475569; }
+      .lbl { font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .body { font-size: 10.5px; fill: #0f172a; }
+      .sm { font-size: 9.8px; fill: #475569; }
+      .hdr { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+
+  </defs>
+  <rect width="720" height="355" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="8"/>
+  <text x="20" y="26" class="title">Figure 1: How FDM and MSLA (Resin) 3D Printers Build Parts</text>
+  <text x="20" y="42" class="subtitle">FDM stacks melted plastic lines from the bottom up; MSLA cures liquid photopolymer upside down with UV light.</text>
+  <line x1="20" y1="50" x2="700" y2="50" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="20" y="62" width="330" height="276" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.4"/>
+  <rect x="20" y="62" width="330" height="24" rx="6" fill="#2563eb"/>
+  <rect x="20" y="81" width="330" height="5" fill="#2563eb"/>
+  <text x="30" y="78" class="hdr">FDM (Fused Deposition Modeling)</text>
+  <rect x="32" y="96" width="306" height="172" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <circle cx="74" cy="134" r="22" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+  <circle cx="74" cy="134" r="8" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+  <text x="74" y="168" class="sm" text-anchor="middle">Filament Spool</text>
+  <path d="M 96 128 C 138 110, 172 104, 184 126" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <rect x="166" y="126" width="36" height="24" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+  <text x="184" y="142" class="sm" text-anchor="middle" fill="#0f172a">Drive</text>
+  <rect x="172" y="150" width="24" height="24" rx="2" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+  <polygon points="178,174 190,174 184,188" fill="#d97706" stroke="#0f172a" stroke-width="1.2"/>
+  <line x1="202" y1="162" x2="218" y2="156" stroke="#475569" stroke-width="1"/>
+  <text x="222" y="154" class="lbl" fill="#dc2626">Hotend (200-350 C)</text>
+  <text x="222" y="167" class="sm">0.4 mm nozzle</text>
+  <rect x="136" y="232" width="96" height="6" rx="2" fill="#93c5fd" stroke="#2563eb" stroke-width="0.9"/>
+  <rect x="136" y="225" width="96" height="6" rx="2" fill="#93c5fd" stroke="#2563eb" stroke-width="0.9"/>
+  <rect x="136" y="218" width="96" height="6" rx="2" fill="#93c5fd" stroke="#2563eb" stroke-width="0.9"/>
+  <rect x="136" y="211" width="96" height="6" rx="2" fill="#93c5fd" stroke="#2563eb" stroke-width="0.9"/>
+  <rect x="136" y="204" width="96" height="6" rx="2" fill="#93c5fd" stroke="#2563eb" stroke-width="0.9"/>
+  <rect x="136" y="197" width="96" height="6" rx="2" fill="#93c5fd" stroke="#2563eb" stroke-width="0.9"/>
+  <text x="242" y="218" class="sm">Stacked plastic</text>
+  <text x="242" y="230" class="sm">layers (0.1-0.3 mm)</text>
+  <rect x="88" y="240" width="192" height="11" rx="2" fill="#334155"/>
+  <text x="184" y="262" class="lbl" text-anchor="middle">Heated Build Plate (PEI, 60-110 C)</text>
+  <text x="34" y="286.0" class="sm" text-anchor="start" fill="#0f172a">- Mechanical strength, large parts, low filament cost (~$20/kg)</text>
+  <text x="34" y="301.5" class="sm" text-anchor="start" fill="#0f172a">- Easy multicolor / multi-material (AMS or multi-toolhead)</text>
+  <text x="34" y="317.0" class="sm" text-anchor="start" fill="#0f172a">- Visible horizontal layer lines; anisotropic along Z-axis</text>
+  <rect x="370" y="62" width="330" height="276" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.4"/>
+  <rect x="370" y="62" width="330" height="24" rx="6" fill="#7c3aed"/>
+  <rect x="370" y="81" width="330" height="5" fill="#7c3aed"/>
+  <text x="380" y="78" class="hdr">MSLA / LFD Resin (Stereolithography)</text>
+  <rect x="382" y="96" width="306" height="172" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="526" y="102" width="16" height="24" fill="#cbd5e1" stroke="#475569" stroke-width="1"/>
+  <line x1="564" y1="132" x2="564" y2="106" stroke="#16a34a" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  <text x="574" y="122" class="lbl" fill="#16a34a">Lifts Up (Z)</text>
+  <rect x="468" y="126" width="132" height="10" rx="2" fill="#334155"/>
+  <text x="412" y="134" class="sm">Build Plate</text>
+  <line x1="494" y1="136" x2="494" y2="152" stroke="#475569" stroke-width="1.3"/>
+  <line x1="514" y1="136" x2="514" y2="152" stroke="#475569" stroke-width="1.3"/>
+  <line x1="534" y1="136" x2="534" y2="152" stroke="#475569" stroke-width="1.3"/>
+  <line x1="554" y1="136" x2="554" y2="152" stroke="#475569" stroke-width="1.3"/>
+  <line x1="574" y1="136" x2="574" y2="152" stroke="#475569" stroke-width="1.3"/>
+  <polygon points="486,152 582,152 572,190 496,190" fill="#c4b5fd" stroke="#7c3aed" stroke-width="1.4"/>
+  <text x="534" y="175" class="lbl" text-anchor="middle" fill="#0f172a">Cured Part</text>
+  <rect x="448" y="176" width="172" height="32" fill="#ddd6fe" fill-opacity="0.45" stroke="#475569" stroke-width="1.5"/>
+  <text x="626" y="192" class="sm">Liquid</text>
+  <text x="626" y="204" class="sm">Resin Vat</text>
+  <rect x="448" y="208" width="172" height="6" fill="#94a3b8"/>
+  <rect x="448" y="216" width="172" height="10" fill="#1e293b"/>
+  <text x="440" y="224" class="sm" text-anchor="end">LCD Mask</text>
+  <line x1="474" y1="246" x2="474" y2="229" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#arrowBlue)"/>
+  <line x1="504" y1="246" x2="504" y2="229" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#arrowBlue)"/>
+  <line x1="534" y1="246" x2="534" y2="229" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#arrowBlue)"/>
+  <line x1="564" y1="246" x2="564" y2="229" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#arrowBlue)"/>
+  <line x1="594" y1="246" x2="594" y2="229" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#arrowBlue)"/>
+  <rect x="454" y="246" width="160" height="14" rx="3" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="534" y="256" class="lbl" text-anchor="middle" fill="#7c3aed">405 nm UV LED Array (LFD)</text>
+  <text x="384" y="286.0" class="sm" text-anchor="start" fill="#0f172a">- Razor-sharp 35-50 um XY detail; smooth, near-isotropic finish</text>
+  <text x="384" y="301.5" class="sm" text-anchor="start" fill="#0f172a">- Full build plate cures in the same time as a single part</text>
+  <text x="384" y="317.0" class="sm" text-anchor="start" fill="#0f172a">- Requires nitrile gloves, ventilation, IPA wash &amp; UV post-cure</text>
+</svg>

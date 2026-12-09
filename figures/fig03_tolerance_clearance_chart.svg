@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="345" viewBox="0 0 720 345" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-size: 14.5px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 11px; fill: #475569; }
+      .sub { font-size: 11.5px; font-weight: 700; fill: #475569; }
+      .lbl { font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .body { font-size: 10.5px; fill: #0f172a; }
+      .sm { font-size: 9.8px; fill: #475569; }
+      .hdr { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+
+  </defs>
+  <rect width="720" height="345" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="8"/>
+  <text x="20" y="26" class="title">Figure 3: Designing Fits &amp; Clearances (And Fixing Undersized Horizontal Holes)</text>
+  <text x="20" y="42" class="subtitle">Never model a 10.0 mm peg for a 10.0 mm hole — add radial clearance for your printer's real-world tolerance.</text>
+  <line x1="20" y1="50" x2="700" y2="50" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="20" y="72" class="sub">Radial Clearance Between Mating Parts (Standard 0.4 mm FDM Nozzle)</text>
+  <rect x="24.0" y="84" width="122.2" height="42" fill="#fef2f2" stroke="#dc2626" stroke-width="1.4"/>
+  <text x="85.1" y="102" class="lbl" text-anchor="middle" fill="#dc2626">Fused / Jammed</text>
+  <text x="85.1" y="117" class="sm" text-anchor="middle" fill="#0f172a">0.00-0.10 mm</text>
+  <rect x="146.2" y="84" width="97.7" height="42" fill="#fffbeb" stroke="#d97706" stroke-width="1.4"/>
+  <text x="195.1" y="102" class="lbl" text-anchor="middle" fill="#d97706">Press Fit</text>
+  <text x="195.1" y="117" class="sm" text-anchor="middle" fill="#0f172a">0.10-0.15 mm</text>
+  <rect x="243.9" y="84" width="195.5" height="42" fill="#eff6ff" stroke="#2563eb" stroke-width="1.4"/>
+  <text x="341.7" y="102" class="lbl" text-anchor="middle" fill="#2563eb">Snug Sliding (Lids, Dowels)</text>
+  <text x="341.7" y="117" class="sm" text-anchor="middle" fill="#0f172a">0.20-0.30 mm</text>
+  <rect x="439.4" y="84" width="256.6" height="42" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.4"/>
+  <text x="567.7" y="102" class="lbl" text-anchor="middle" fill="#16a34a">Free Hinge / Print-in-Place</text>
+  <text x="567.7" y="117" class="sm" text-anchor="middle" fill="#0f172a">0.40-0.50 mm</text>
+  <line x1="24.0" y1="126" x2="24.0" y2="132" stroke="#475569" stroke-width="1.2"/>
+  <text x="24.0" y="144" class="sm" text-anchor="middle">0.0 mm</text>
+  <line x1="146.2" y1="126" x2="146.2" y2="132" stroke="#475569" stroke-width="1.2"/>
+  <text x="146.2" y="144" class="sm" text-anchor="middle">0.1 mm</text>
+  <line x1="268.4" y1="126" x2="268.4" y2="132" stroke="#475569" stroke-width="1.2"/>
+  <text x="268.4" y="144" class="sm" text-anchor="middle">0.2 mm</text>
+  <line x1="390.5" y1="126" x2="390.5" y2="132" stroke="#475569" stroke-width="1.2"/>
+  <text x="390.5" y="144" class="sm" text-anchor="middle">0.3 mm</text>
+  <line x1="512.7" y1="126" x2="512.7" y2="132" stroke="#475569" stroke-width="1.2"/>
+  <text x="512.7" y="144" class="sm" text-anchor="middle">0.4 mm</text>
+  <line x1="634.9" y1="126" x2="634.9" y2="132" stroke="#475569" stroke-width="1.2"/>
+  <text x="634.9" y="144" class="sm" text-anchor="middle">0.5 mm</text>
+  <rect x="20" y="162" width="330" height="166" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.4"/>
+  <rect x="20" y="162" width="330" height="24" rx="6" fill="#dc2626"/>
+  <rect x="20" y="181" width="330" height="5" fill="#dc2626"/>
+  <text x="30" y="178" class="hdr">Problem: Round Horizontal Holes Print Small &amp; Oval</text>
+  <rect x="34" y="196" width="114" height="118" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <circle cx="91" cy="255" r="34" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <path d="M 60 255 A 31 31 0 1 0 122 255 C 122 237, 108 232, 91 232 C 74 232, 60 237, 60 255 Z" fill="#fee2e2" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="91" y="258" class="sm" text-anchor="middle" fill="#dc2626" font-weight="700">Drooped roof</text>
+  <text x="91" y="302" class="sm" text-anchor="middle">Dashed=CAD</text>
+  <text x="91" y="312" class="sm" text-anchor="middle">Red=Printed</text>
+  <text x="158" y="212.0" class="sm" text-anchor="start" fill="#0f172a">Three causes shrink holes:</text>
+  <text x="158" y="226.5" class="sm" text-anchor="start" fill="#0f172a">1. Top of a horizontal hole is a</text>
+  <text x="158" y="241.0" class="sm" text-anchor="start" fill="#0f172a">   nearly flat overhang -&gt; sags.</text>
+  <text x="158" y="255.5" class="sm" text-anchor="start" fill="#0f172a">2. Curved walls pull inward as</text>
+  <text x="158" y="270.0" class="sm" text-anchor="start" fill="#0f172a">   hot filament cools.</text>
+  <text x="158" y="284.5" class="sm" text-anchor="start" fill="#0f172a">3. STL chords cut inside circles.</text>
+  <text x="158" y="299.0" class="sm" text-anchor="start" fill="#0f172a">Result: 0.15-0.35 mm undersized.</text>
+  <rect x="370" y="162" width="330" height="166" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.4"/>
+  <rect x="370" y="162" width="330" height="24" rx="6" fill="#16a34a"/>
+  <rect x="370" y="181" width="330" height="5" fill="#16a34a"/>
+  <text x="380" y="178" class="hdr">Fix: 45-Degree Teardrop Hole (Self-Supporting)</text>
+  <rect x="384" y="196" width="114" height="118" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <path d="M 419.8 240.8 L 441 219.6 L 462.2 240.8 A 30 30 0 1 1 419.8 240.8 Z" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8"/>
+  <circle cx="441" cy="262" r="26" fill="none" stroke="#2563eb" stroke-width="1.3" stroke-dasharray="3,2"/>
+  <text x="441" y="266" class="sm" text-anchor="middle" fill="#2563eb" font-weight="700">Shaft Fits!</text>
+  <text x="441" y="213" class="sm" text-anchor="middle" fill="#16a34a" font-weight="700">45 deg peak</text>
+  <text x="508" y="212.0" class="sm" text-anchor="start" fill="#0f172a">Why engineers love teardrops:</text>
+  <text x="508" y="226.5" class="sm" text-anchor="start" fill="#0f172a">- Replaces the flat 12-o'clock</text>
+  <text x="508" y="241.0" class="sm" text-anchor="start" fill="#0f172a">  roof with two clean 45 deg</text>
+  <text x="508" y="255.5" class="sm" text-anchor="start" fill="#0f172a">  slopes (zero supports needed).</text>
+  <text x="508" y="270.0" class="sm" text-anchor="start" fill="#0f172a">- Keeps true bearing/bolt ID.</text>
+  <text x="508" y="284.5" class="sm" text-anchor="start" fill="#0f172a">- Bonus: For vertical M3 holes,</text>
+  <text x="508" y="299.0" class="sm" text-anchor="start" fill="#0f172a">  print a 12-min test coupon!</text>
+</svg>

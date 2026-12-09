@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-size: 14.5px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 11px; fill: #475569; }
+      .sub { font-size: 11.5px; font-weight: 700; fill: #475569; }
+      .lbl { font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .body { font-size: 10.5px; fill: #0f172a; }
+      .sm { font-size: 9.8px; fill: #475569; }
+      .hdr { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+
+  </defs>
+  <rect width="720" height="340" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="8"/>
+  <text x="20" y="26" class="title">Figure 7: Resin DfAM — Breaking Suction Cups with 30-Degree Tilt &amp; Vent Holes</text>
+  <text x="20" y="42" class="subtitle">Printing a hollow box flat traps vacuum against the release film; tilting plus drain/vent holes prevents blowouts.</text>
+  <line x1="20" y1="50" x2="700" y2="50" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="20" y="62" width="330" height="260" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.4"/>
+  <rect x="20" y="62" width="330" height="24" rx="6" fill="#dc2626"/>
+  <rect x="20" y="81" width="330" height="5" fill="#dc2626"/>
+  <text x="30" y="78" class="hdr">FAIL: Flat Hollow Box (Sealed Suction Cup)</text>
+  <rect x="34" y="96" width="302" height="156" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="78" y="108" width="214" height="10" rx="2" fill="#334155"/>
+  <text x="185" y="105" class="sm" text-anchor="middle">Inverted Build Plate (Lifting Up)</text>
+  <path d="M 112 118 L 258 118 L 258 214 L 240 214 L 240 134 L 130 134 L 130 214 L 112 214 Z" fill="#fecaca" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="185" y="168" class="lbl" text-anchor="middle" fill="#dc2626">SEALED VACUUM</text>
+  <text x="185" y="182" class="sm" text-anchor="middle" fill="#dc2626">(Plunger Effect!)</text>
+  <line x1="88" y1="184" x2="88" y2="146" stroke="#dc2626" stroke-width="2" marker-end="url(#arrowRed)"/>
+  <text x="82" y="170" class="sm" text-anchor="end" fill="#dc2626">High</text>
+  <text x="82" y="181" class="sm" text-anchor="end" fill="#dc2626">peel!</text>
+  <rect x="64" y="216" width="242" height="8" rx="2" fill="#94a3b8"/>
+  <text x="185" y="238" class="sm" text-anchor="middle">Vat Release Film (LFD / FEP)</text>
+  <text x="36" y="270.0" class="sm" text-anchor="start" fill="#0f172a">- Massive peel force rips walls or tears parts off supports</text>
+  <text x="36" y="285.5" class="sm" text-anchor="start" fill="#0f172a">- Trapped liquid resin never drains or cures -&gt; cracks later</text>
+  <text x="36" y="301.0" class="sm" text-anchor="start" fill="#0f172a">- Huge flat cross-section causes warping &amp; blooming</text>
+  <rect x="370" y="62" width="330" height="260" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.4"/>
+  <rect x="370" y="62" width="330" height="24" rx="6" fill="#16a34a"/>
+  <rect x="370" y="81" width="330" height="5" fill="#16a34a"/>
+  <text x="380" y="78" class="hdr">PASS: Tilted 30 Deg + Two 3.5 mm Vent/Drain Holes</text>
+  <rect x="384" y="96" width="302" height="156" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="428" y="108" width="214" height="10" rx="2" fill="#334155"/>
+  <text x="535" y="105" class="sm" text-anchor="middle">Build Plate (Small Peel Footprint)</text>
+  <line x1="466" y1="118" x2="466" y2="152" stroke="#475569" stroke-width="1.3"/>
+  <line x1="496" y1="118" x2="496" y2="134" stroke="#475569" stroke-width="1.3"/>
+  <line x1="528" y1="118" x2="528" y2="128" stroke="#475569" stroke-width="1.3"/>
+  <line x1="562" y1="118" x2="562" y2="146" stroke="#475569" stroke-width="1.3"/>
+  <line x1="594" y1="118" x2="594" y2="166" stroke="#475569" stroke-width="1.3"/>
+  <g transform="translate(532, 166) rotate(28)">
+    <rect x="-64" y="-26" width="128" height="52" rx="3" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.8"/>
+    <rect x="-52" y="-16" width="104" height="32" rx="2" fill="#ffffff" stroke="#16a34a" stroke-width="1.2"/>
+    <rect x="-44" y="-29" width="14" height="16" fill="#ffffff" stroke="#2563eb" stroke-width="1.4"/>
+    <rect x="30" y="13" width="14" height="16" fill="#ffffff" stroke="#2563eb" stroke-width="1.4"/>
+  </g>
+  <line x1="498" y1="126" x2="452" y2="148" stroke="#2563eb" stroke-width="1.3"/>
+  <text x="448" y="152" class="sm" text-anchor="end" fill="#2563eb" font-weight="700">Vent hole</text>
+  <text x="448" y="163" class="sm" text-anchor="end">(near plate)</text>
+  <line x1="564" y1="202" x2="614" y2="202" stroke="#2563eb" stroke-width="1.3"/>
+  <text x="618" y="199" class="sm" fill="#2563eb" font-weight="700">Drain hole</text>
+  <text x="618" y="210" class="sm">(3.5 mm+)</text>
+  <rect x="414" y="216" width="242" height="8" rx="2" fill="#94a3b8"/>
+  <text x="535" y="238" class="sm" text-anchor="middle">Tiny cross-section peels smoothly off film</text>
+  <text x="386" y="270.0" class="sm" text-anchor="start" fill="#0f172a">- Vent hole near build plate breaks vacuum on every layer</text>
+  <text x="386" y="285.5" class="sm" text-anchor="start" fill="#0f172a">- Opposite drain hole lets resin + IPA flush out cleanly</text>
+  <text x="386" y="301.0" class="sm" text-anchor="start" fill="#0f172a">- Keep shell walls &gt;= 2.0 mm; hollowing saves 70%+ resin</text>
+</svg>

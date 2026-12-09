@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="368" viewBox="0 0 720 368" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-size: 14.5px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 11px; fill: #475569; }
+      .sub { font-size: 11.5px; font-weight: 700; fill: #475569; }
+      .lbl { font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .body { font-size: 10.5px; fill: #0f172a; }
+      .sm { font-size: 9.8px; fill: #475569; }
+      .hdr { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+
+  </defs>
+  <rect width="720" height="368" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="8"/>
+  <text x="20" y="26" class="title">Figure 6: Multicolor Waste — Single-Nozzle AMS/MMU vs. Multi-Toolhead Changers</text>
+  <text x="20" y="42" class="subtitle">Verified math for our 54 g Benchtop Sensor Enclosure (120 material swaps per build plate, from code/print_calc.py).</text>
+  <line x1="20" y1="50" x2="700" y2="50" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="20" y="60" width="330" height="82" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.4"/>
+  <rect x="20" y="60" width="330" height="22" rx="6" fill="#dc2626"/>
+  <rect x="20" y="77" width="330" height="5" fill="#dc2626"/>
+  <text x="30" y="76" class="hdr">Single-Nozzle Changer (AMS 2 Pro / MMU3)</text>
+  <text x="32" y="98" class="sm" text-anchor="start" fill="#0f172a">Multiple spools merge into ONE hotend.</text>
+  <text x="32" y="112" class="sm" text-anchor="start" fill="#0f172a">Every color swap cuts, retracts, and purges ~0.45 g (~55 s).</text>
+  <text x="32" y="126" class="sm" text-anchor="start" fill="#0f172a">Best trick: fill the build plate to amortize fixed purge waste!</text>
+  <rect x="370" y="60" width="330" height="82" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.4"/>
+  <rect x="370" y="60" width="330" height="22" rx="6" fill="#16a34a"/>
+  <rect x="370" y="77" width="330" height="5" fill="#16a34a"/>
+  <text x="380" y="76" class="hdr">Multi-Toolhead (Bambu H3C / Snapmaker U1 / Prusa XL+)</text>
+  <text x="382" y="98" class="sm" text-anchor="start" fill="#0f172a">4 to 9 dedicated hotends dock &amp; swap in 5-6 seconds.</text>
+  <text x="382" y="112" class="sm" text-anchor="start" fill="#0f172a">Zero nozzle flushing (8 g tiny wipe tower -&gt; 87.5% less waste).</text>
+  <text x="382" y="126" class="sm" text-anchor="start" fill="#0f172a">Unlocks 75A TPU, soluble supports &amp; mixed nozzle sizes!</text>
+  <rect x="20" y="152" width="680" height="202" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="34" y="172" class="sub">Filament Used per Enclosure Unit (Grams)</text>
+  <rect x="416" y="162" width="12" height="10" rx="2" fill="#2563eb"/>
+  <text x="432" y="171" class="sm">Useful Part (54.0 g)</text>
+  <rect x="556" y="162" width="12" height="10" rx="2" fill="#dc2626"/>
+  <text x="572" y="171" class="sm">Purge / Tower Waste</text>
+  <text x="208" y="206" class="body" text-anchor="end" font-weight="600">Single-Nozzle AMS (1 copy)</text>
+  <rect x="216" y="194" width="132.3" height="18" rx="2" fill="#2563eb"/>
+  <rect x="348.3" y="194" width="156.8" height="18" rx="2" fill="#dc2626"/>
+  <text x="282.1" y="206.5" class="sm" text-anchor="middle" style="fill:#ffffff;font-weight:700">54 g</text>
+  <text x="513.1" y="206.5" class="sm" fill="#0f172a">64.0 g waste (54.2%) | 3.42 h/u</text>
+  <text x="208" y="236" class="body" text-anchor="end" font-weight="600">Single-Nozzle AMS (6 copies)</text>
+  <rect x="216" y="224" width="132.3" height="18" rx="2" fill="#2563eb"/>
+  <rect x="348.3" y="224" width="26.2" height="18" rx="2" fill="#dc2626"/>
+  <text x="282.1" y="236.5" class="sm" text-anchor="middle" style="fill:#ffffff;font-weight:700">54 g</text>
+  <text x="382.5" y="236.5" class="sm" fill="#0f172a">10.7 g/u waste (16.5%) | 1.89 h/u</text>
+  <text x="208" y="266" class="body" text-anchor="end" font-weight="600">Snapmaker U1 4-Head (1 copy)</text>
+  <rect x="216" y="254" width="132.3" height="18" rx="2" fill="#2563eb"/>
+  <rect x="348.3" y="254" width="19.6" height="18" rx="2" fill="#dc2626"/>
+  <text x="282.1" y="266.5" class="sm" text-anchor="middle" style="fill:#ffffff;font-weight:700">54 g</text>
+  <text x="375.9" y="266.5" class="sm" fill="#0f172a">8.0 g waste (12.9%) | 1.75 h/u</text>
+  <text x="208" y="296" class="body" text-anchor="end" font-weight="600">Bambu H3C 9-Head (1 copy)</text>
+  <rect x="216" y="284" width="132.3" height="18" rx="2" fill="#2563eb"/>
+  <rect x="348.3" y="284" width="19.6" height="18" rx="2" fill="#dc2626"/>
+  <text x="282.1" y="296.5" class="sm" text-anchor="middle" style="fill:#ffffff;font-weight:700">54 g</text>
+  <text x="375.9" y="296.5" class="sm" fill="#0f172a">8.0 g waste (12.9%) | 1.53 h/u</text>
+  <text x="208" y="326" class="body" text-anchor="end" font-weight="600">Multi-Toolhead (6 copies)</text>
+  <rect x="216" y="314" width="132.3" height="18" rx="2" fill="#2563eb"/>
+  <rect x="348.3" y="314" width="3.2" height="18" rx="2" fill="#dc2626"/>
+  <text x="282.1" y="326.5" class="sm" text-anchor="middle" style="fill:#ffffff;font-weight:700">54 g</text>
+  <text x="359.5" y="326.5" class="sm" fill="#0f172a">1.3 g/u waste (2.4%) | 1.37-1.61 h/u</text>
+</svg>
